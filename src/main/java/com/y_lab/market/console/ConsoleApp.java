@@ -463,7 +463,7 @@ public class ConsoleApp {
      */
     private String readOrDefault(String input, String def) {
         if (input == null || input.isEmpty()) {
-            return def;
+            return def;g
         }
         return input;
     }
