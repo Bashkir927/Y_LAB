@@ -17,11 +17,13 @@ public class Category implements Identifiable<Long>{
         this.parentCategoryId = parentCategoryId;
     }
 
+    
     @Override
     public Long getId() {
         return id;
     }
 
+    
     @Override
     public void setId(Long id) {
         this.id = id;
@@ -65,6 +67,9 @@ public class Category implements Identifiable<Long>{
                 '}';
     }
 }
+
+
+
 
 
 

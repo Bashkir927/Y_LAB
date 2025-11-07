@@ -276,7 +276,7 @@ public class ConsoleApp {
     }
 
     /**
-     * Добавление товара (только ADMIN).
+     * Добавление товара (ADMIN/SELLER).
      */
     private void addProduct() {
         try {
@@ -294,7 +294,7 @@ public class ConsoleApp {
     }
 
     /**
-     * Обновление товара (только ADMIN).
+     * Обновление товара (ADMIN/SELLER).
      */
     private void updateProduct() {
         try {
@@ -322,7 +322,7 @@ public class ConsoleApp {
     }
 
     /**
-     * Удаление товара (только ADMIN).
+     * Удаление товара (ADMIN/SELLER).
      */
     private void deleteProduct() {
         try {
@@ -384,7 +384,7 @@ public class ConsoleApp {
     }
 
     /**
-     * Настройка роли пользователя (ADMIN/USER), доступно только ADMIN.
+     * Настройка роли пользователя (ADMIN/SELLER/USER), доступно только ADMIN.
      */
     private void configureRoles() {
         try {

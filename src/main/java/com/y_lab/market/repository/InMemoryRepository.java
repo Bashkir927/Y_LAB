@@ -23,6 +23,12 @@ public class InMemoryRepository<T extends Identifiable<Long>> implements Reposit
         if (entity.getId() == null) {
             long id = idSequence.incrementAndGet();
             entity.setId(id);
+        } else {
+            long currentId = entity.getId();
+            long sequenceValue = idSequence.get();
+            if (currentId > sequenceValue) {
+                idSequence.set(currentId);
+            }
         }
         storage.put(entity.getId(), entity);
         return entity;
@@ -32,6 +38,7 @@ public class InMemoryRepository<T extends Identifiable<Long>> implements Reposit
     public synchronized T findById(Long id) {
         T found = storage.get(id);
         if (found == null) {
+            //System.out.println("Товара с таким ID не существует");
             throw new EntityNotFoundException("Entity not found by id=" + id);
         }
         return found;
@@ -46,6 +53,7 @@ public class InMemoryRepository<T extends Identifiable<Long>> implements Reposit
     public synchronized void deleteById(Long id) {
         T removed = storage.remove(id);
         if (removed == null) {
+            //System.out.println("Товара с таким ID не существует");
             throw new EntityNotFoundException("Entity not found by id=" + id);
         }
     }

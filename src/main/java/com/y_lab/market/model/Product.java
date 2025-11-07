@@ -24,11 +24,13 @@ public class Product  implements Identifiable<Long>{
         this.description = description;
     }
 
+    
     @Override
     public Long getId() {
         return id;
     }
 
+    
     @Override
     public void setId(Long id) {
         this.id = id;
@@ -94,9 +96,12 @@ public class Product  implements Identifiable<Long>{
                 ", \nКатегория: '" + category + '\'' +
                 ", \nБрэнд '" + brand + '\'' +
                 ", \nЦена: " + price +
-                ", \nОписание'" + description + '\''+"\n";
+                ", \nОписание: '" + description + '\''+"\n";
     }
 }
+
+
+
 
 
 

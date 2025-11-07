@@ -19,11 +19,13 @@ public class AuditLog implements Identifiable<Long>{
         this.action = action;
         this.timestamp = timestamp;
     }
+
     @Override
     public Long getId() {
         return id;
     }
 
+    
     @Override
     public void setId(Long id) {
         this.id = id;
@@ -76,6 +78,9 @@ public class AuditLog implements Identifiable<Long>{
                 '}';
     }
 }
+
+
+
 
 
 
